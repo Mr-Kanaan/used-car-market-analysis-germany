@@ -1,0 +1,29 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Dataset files
+data/
+*.parquet
+*.csv
+*.xlsx
+*.xls
+*.zip
+*.db
+*.sqlite
+*.sqlite3
+
+# Local settings and credentials
+.vscode/
+.env
+.env.*
+*.pem
+
+# Temporary files
+~$*
+Thumbs.db
+.DS_Store

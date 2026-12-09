@@ -1,0 +1,23 @@
+[project]
+name = "used-car-market-analysis-germany"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "openpyxl>=3.1.5",
+    "pandas>=3.1.2",
+    "pyarrow>=26.0.1",
+    "seaborn>=0.13.2",
+    "sqlalchemy>=2.1.10",
+]
+
+[project.scripts]
+used-car-market-analysis-germany = "used_car_market_analysis_germany:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
