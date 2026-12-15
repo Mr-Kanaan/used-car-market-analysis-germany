@@ -1,3 +1,7 @@
+IF DB_ID('UsedCarMarketGermany') IS NULL
+    CREATE DATABASE UsedCarMarketGermany;
+GO
+
 USE UsedCarMarketGermany;
 GO
 
